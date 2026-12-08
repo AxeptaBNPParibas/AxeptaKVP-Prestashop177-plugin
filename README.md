@@ -28,15 +28,6 @@ Le module Axepta BNP Paribas pour PrestaShop permet d'accepter des paiements sé
 | 1.7.0 à 1.7.6.x | [AxeptaKVP-Prestashop17-plugin](https://github.com/AxeptaBNPParibas/AxeptaKVP-Prestashop17-plugin) |
 | 1.7.7 à 9.x | [AxeptaKVP-Prestashop177-plugin](https://github.com/AxeptaBNPParibas/AxeptaKVP-Prestashop177-plugin) |
 
-## Compatibilité
-
-| | Minimum | Maximum |
-|---|---|---|
-| PrestaShop | 1.7.7 | 9.x |
-| PHP | 7.1 | 8.5 |
-
-PrestaShop **1.7.7** à **9.x**. La version de PHP utilisable dépend aussi de celle que supporte votre version de PrestaShop.
-
 ## 💳 Moyens de paiement
 
 À activer par compte, selon le contrat souscrit :
